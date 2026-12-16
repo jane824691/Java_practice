@@ -3,8 +3,18 @@ import java.util.Scanner;
 
 public class ConditionalStatement {
 
+        /*
+        * public 代表公開，允許其他類別存取
+        * private 常使用於保護資料，例如密碼
+        * static 定義類別方法
+        */
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+
+        /*
+        * || or時，當兩個布林值，其中一個為true，結果都為true
+        */
+
 
         // 確保輸入是數字，避免輸入非數字時程式崩潰
         // System.out.print("請輸入一個整數: ");
@@ -18,7 +28,7 @@ public class ConditionalStatement {
         //         System.out.print("請輸入另一個整數: ");
         //         if (scanner.hasNextInt()) {
         //             int number2 = scanner.nextInt();
-        //             switch (operator) {
+        //             switch (operator) { 
         //                 // 寫法 1：
         //                 // case "+":
         //                 //     System.out.println(number1 + number2);
@@ -69,13 +79,18 @@ public class ConditionalStatement {
 
         // 想改用下方較簡潔、可重複輸入的版本時，
         // 可以把上面的原始練習先註解，再取消下一行的註解：
-        betterCalculator(scanner);
+
+        // betterCalculator(scanner);
+        ConditionalStatement.betterCalculator(scanner); // class名稱+方法也可呼叫
     }
 
     /*
      * 較簡潔的寫法：把重複的「輸入檢查」抽成方法。
      * 好處是不用為每一個數字都寫一層 if / else，
      * 使用者輸入錯誤時也會一直提示，直到輸入正確為止。
+
+     * void 代表沒有回傳值, 可直接使用 return 中斷值
+     * 反之 , 未寫 void 代表方法一定要有 return 不然報錯
      */
     public static void betterCalculator(Scanner scanner) {
         int number1 = readInteger(scanner, "請輸入一個整數: ");
